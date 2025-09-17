@@ -1,0 +1,15 @@
+{
+	"version": 1,
+	"changelists": [
+		{
+			"guid": "00000000000000000000000000000000",
+			"description": "Default Uncontrolled Changelist",
+			"files": [
+				"C:/cocainedentist/Unreal Projects/Projects/Project_0917/Content/NewMap.umap",
+				"C:/cocainedentist/Unreal Projects/Projects/Project_0917/Content/BP_Hello.uasset",
+				"C:/cocainedentist/Unreal Projects/Projects/Project_0917/Content/M_Image.uasset",
+				"C:/cocainedentist/Unreal Projects/Projects/Project_0917/Content/image.uasset"
+			]
+		}
+	]
+}
